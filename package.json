@@ -5,8 +5,9 @@
   "main": "index.js",
   "scripts": {
     "build": "pnpm -r run build",
-    "dev:app1": " pnpm --filter app1 dev",
-    "dev:app2": " pnpm --filter app2 dev"
+    "dev": "turbo run dev",
+    "dev:app1": " turbo run dev --filter=app1...",
+    "dev:app2": "turbo run dev --filter=app2..."
   },
   "keywords": [],
   "author": "",
