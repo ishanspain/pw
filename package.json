@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "pnpm -r run build",
-    "app1": " pnpm --filter app1 start",
-    "app2": " pnpm --filter app2 start"
+    "dev:app1": " pnpm --filter app1 dev",
+    "dev:app2": " pnpm --filter app2 dev"
   },
   "keywords": [],
   "author": "",
