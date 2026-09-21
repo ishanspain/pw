@@ -1,3 +1,3 @@
 export function dateNow() {
-    return `change on 13:26 ${Date.now()}`;
+    return `change on sep-21 15:34 ${Date.now()}`;
 }

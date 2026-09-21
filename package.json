@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "pnpm -r run build",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "app1": " pnpm --filter app1 start",
+    "app2": " pnpm --filter app2 start"
   },
   "keywords": [],
   "author": "",
