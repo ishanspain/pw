@@ -69,6 +69,30 @@ Supports conditional exports too (import vs require, node vs browser, types):
   }
 a) without "./" only allowed: - import, require, and default
 
+
+{
+  "name": "@repo/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./components/*": "./components/*.tsx",
+    "./styles.css": "./styles.css",
+    "./lib/utils": "./lib/utils.ts"
+  },
+}
+
+1. "./components/*": "./components/*.tsx"
+> This is a wildcard (pattern) export. The * is substituted on both sides
+
+import { Button } from "@repo/ui/components/button"
+// resolves to → <package>/components/button.tsx
+
+2. "./styles.css": "./styles.css"
+> A direct, one-to-one mapping for the stylesheet:
+
+import "@repo/ui/styles.css"
+// resolves to → <package>/styles.css
+
 ```
 
 --------------------------------------
