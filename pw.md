@@ -69,6 +69,7 @@ Supports conditional exports too (import vs require, node vs browser, types):
   }
 a) without "./" only allowed: - import, require, and default
 
+------------------------------------
 
 {
   "name": "@repo/ui",
